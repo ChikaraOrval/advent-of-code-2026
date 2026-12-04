@@ -15,4 +15,6 @@ const fewestInstructions = (barcode) => {
 
 const part1 = () => barcodes.reduce((total, barcode) => total + fewestInstructions(barcode), 0);
 
-console.log(part1());
+const part2 = () => fewestInstructions(barcodes.join(''));
+
+console.log(`${part1()} ${part2()}`);
